@@ -57,7 +57,7 @@ export default function ContactSection() {
           </p>
 
           <div className="flex flex-col sm:flex-row items-center justify-center gap-6 pt-6">
-            <InfoChip icon={Mail} text="contact@gopitrading.in" />
+            <InfoChip icon={Mail} text="gopitradingandtransporting@gmail.com" />
             <InfoChip icon={MapPin} text="India · Multi-State Operations" />
           </div>
 
